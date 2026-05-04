@@ -26,7 +26,7 @@ Here is a look at the system in action (extracted from the project report):
 
 | Home & Map View | Finding Garages |
 | :---: | :---: |
-| <img src="assets/images/map.png" width="400" alt="Map View"> | <img src="assets/images/placeholder.png" width="400" alt="Finding Garages"> |
+| <img src="assets/images/map.png" width="400" alt="Map View"> | <img src="assets/images/garage.png" width="400" alt="Finding Garages"> |
 
 | Emergency Services | Service Details |
 | :---: | :---: |
