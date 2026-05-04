@@ -11,3 +11,11 @@
 ---
 
 AutoAid is a location-based Android application designed to assist users during unexpected vehicle breakdowns by providing real-time access to essential nearby services such as hospitals, police stations, garages, and petrol pumps. Traditional methods of seeking help are often time-consuming; AutoAid bridges this gap using a cost-effective, map-integrated UI.
+
+## ✨ Features
+
+- 📍 **Automated Location Support:** Fetches and displays your current coordinates accurately on the map.
+- 🔧 **Service Categories:** Instantly find nearby mechanics, garages, towing services, or tire repair.
+- 🚑 **Emergency Access:** Rapidly locate nearby hospitals and police stations during critical situations.
+- 🗺️ **Open-Source Mapping:** Integrates OpenStreetMap (OSM) and the Overpass API for cost-effective, accurate geospatial data retrieval without relying on paid APIs.
+- 📱 **Interactive UI:** Smooth navigation with MVVM architecture, ensuring high responsiveness.
