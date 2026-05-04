@@ -48,3 +48,8 @@ Here is a look at the system in action (extracted from the project report):
 3. Ensure that your device or emulator has internet access, as the app relies on OSM and Overpass API for real-time map data.
 4. Sync the project with Gradle to download dependencies (like `osmdroid`).
 5. Build and run the application.
+
+---
+<div align="center">
+  <i>Engineered with ❤️ by Gaurav, Krish, Divyansh & Ritesh.</i>
+</div>
