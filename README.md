@@ -19,3 +19,17 @@ AutoAid is a location-based Android application designed to assist users during 
 - 🚑 **Emergency Access:** Rapidly locate nearby hospitals and police stations during critical situations.
 - 🗺️ **Open-Source Mapping:** Integrates OpenStreetMap (OSM) and the Overpass API for cost-effective, accurate geospatial data retrieval without relying on paid APIs.
 - 📱 **Interactive UI:** Smooth navigation with MVVM architecture, ensuring high responsiveness.
+
+## 📸 Screenshots
+
+Here is a look at the system in action (extracted from the project report):
+
+| Home & Map View | Finding Garages |
+| :---: | :---: |
+| <img src="assets/images/placeholder.png" width="400" alt="Map View"> | <img src="assets/images/placeholder.png" width="400" alt="Finding Garages"> |
+
+| Emergency Services | Service Details |
+| :---: | :---: |
+| <img src="assets/images/placeholder.png" width="400" alt="Emergency Services"> | <img src="assets/images/placeholder.png" width="400" alt="Service Details"> |
+
+*(Note: Replace the placeholder images with actual screenshots in the `assets/images` directory).*
