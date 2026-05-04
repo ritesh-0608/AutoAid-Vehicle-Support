@@ -33,3 +33,18 @@ Here is a look at the system in action (extracted from the project report):
 | <img src="assets/images/placeholder.png" width="400" alt="Emergency Services"> | <img src="assets/images/placeholder.png" width="400" alt="Service Details"> |
 
 *(Note: Replace the placeholder images with actual screenshots in the `assets/images` directory).*
+
+## 🛠️ Architecture
+
+- **Platform:** Native Android (Java)
+- **Architecture Pattern:** MVVM (Model-View-ViewModel) for clean separation of concerns.
+- **Mapping & Geospatial Data:** OpenStreetMap (OSM) integrated via `osmdroid`, coupled with the Overpass API to query nearby service nodes (hospitals, garages).
+- **Backend/Database:** Firebase Realtime Database / Firestore (for user and service provider data).
+
+## ⚙️ Local Setup Instructions
+
+1. Clone this repository: `git clone https://github.com/ritesh-0608/AutoAid-Vehicle-Support.git`
+2. Open the project in **Android Studio**.
+3. Ensure that your device or emulator has internet access, as the app relies on OSM and Overpass API for real-time map data.
+4. Sync the project with Gradle to download dependencies (like `osmdroid`).
+5. Build and run the application.
