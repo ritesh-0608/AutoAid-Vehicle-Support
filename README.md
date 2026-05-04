@@ -30,7 +30,7 @@ Here is a look at the system in action (extracted from the project report):
 
 | Emergency Services | Service Details |
 | :---: | :---: |
-| <img src="assets/images/placeholder.png" width="400" alt="Emergency Services"> | <img src="assets/images/placeholder.png" width="400" alt="Service Details"> |
+| <img src="assets/images/emergency.png" width="400" alt="Emergency Services"> | <img src="assets/images/details.png" width="400" alt="Service Details"> |
 
 *(Note: Replace the placeholder images with actual screenshots in the `assets/images` directory).*
 
