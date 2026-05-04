@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="poi_options">
+        <item>Search Near Me</item>
+        <item>Police Station</item>
+        <item>Hospital</item>
+        <item>Garage</item>
+        <item>Petrol Pump</item>
+    </string-array>
+</resources>
